@@ -49,7 +49,7 @@ services:
     networks: [web, umami]
 
   umami-db:
-    image: postgres:16-alpine
+    image: postgres:19-alpine
     container_name: portfolio-umami-db
     restart: unless-stopped
     environment:
